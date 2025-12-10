@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Form</title>
+  <script>
+    function validateForm() {
+      let user = document.forms["loginForm"]["username"].value;
+      let pass = document.forms["loginForm"]["password"].value;
+      if (user == "" || pass == "") {
+        alert("Fields must not be empty!");
+        return false;
+      }
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <h2>Login</h2>
+  <form name="loginForm" action="login.php" method="post" onsubmit="return validateForm()">
+    Username: <input type="text" name="username"><br><br>
+    Password: <input type="password" name="password"><br><br>
+    <input type="submit" value="Login">
+  </form>
+</body>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #37d8dd;
+    padding: 20px;
+  }
+  
+  h2 {
+    color: #333;
+  }
+  
+  input[type=text], input[type=password] {
+    width: 50%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+  }
+  
+  input[type=submit] {
+    background-color: #1468e7;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 5%;
+  }
+  
+  input[type=submit]:hover {
+    opacity: 0.8;
+  }
+  ul.li {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+</style>
+</html>
